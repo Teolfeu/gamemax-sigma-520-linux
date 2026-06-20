@@ -1,0 +1,14 @@
+[Unit]
+Description=GameMax Sigma 520 Digital CPU temperature display
+After=default.target
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/gamemax-sigma-display.py
+Restart=always
+RestartSec=2
+TimeoutStopSec=5
+
+[Install]
+WantedBy=default.target
